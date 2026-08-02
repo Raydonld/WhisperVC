@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whispervc-inference"
+version = "0.1.0"
+description = "WhisperVC single-audio inference runtime"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Dong Liu" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES"]
+keywords = ["speech", "voice-conversion", "whisper", "inference"]
+dependencies = [
+  "torch>=2.1",
+  "torchaudio>=2.1",
+  "PyYAML>=6",
+  "numpy>=1.24,<2",
+  "wespeaker",
+  "safetensors>=0.4",
+  "huggingface_hub>=0.24",
+  "diffusers>=0.36,<0.37",
+  "einops>=0.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+whispervc-infer = "whispervc_infer.cli:main"
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2511.01056"
+Models = "https://huggingface.co/RaydonLiu/WhisperVC"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["whispervc_infer*", "whisperVC*"]
+
+[tool.setuptools.package-data]
+whispervc_infer = ["configs/*.yaml", "configs/*.json", "models/whisper_flamingo/assets/*.npz"]

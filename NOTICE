@@ -1,0 +1,11 @@
+WhisperVC Inference
+Copyright 2026 Dong Liu
+
+This product includes inference code derived from OpenAI Whisper,
+HiFi-GAN, FastSpeech2, and Matcha-TTS. See THIRD_PARTY_LICENSES.
+
+WeSpeaker is an external Apache-2.0 dependency. Its checkpoint is downloaded
+separately and remains subject to its model and training-dataset terms.
+
+WhisperVC model weights are distributed separately under CC BY-NC-SA 4.0.
+Other dependencies retain their respective upstream licenses.

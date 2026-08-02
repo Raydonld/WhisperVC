@@ -1,0 +1,2 @@
+from .hifiwrapper import HifiGan
+

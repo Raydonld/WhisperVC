@@ -1,0 +1,32 @@
+language: en
+device: auto
+model_name: whispervc_en_v1
+
+audio:
+  input_sample_rate: 16000
+  vocoder_sample_rate: 22050
+  whisper_n_mels: 128
+  hop_length: 256
+  rms_normalize: true
+  min_duration_seconds: 0.1
+  max_duration_seconds: 20.0
+
+speaker:
+  backend: wespeaker
+  model_dir: checkpoints/wespeaker/voxblink2_samresnet34_ft
+  sample_rate: 16000
+
+gate:
+  enabled: true
+  threshold: 0.7
+  input_dim: 1280
+  hidden_dim: 256
+  dropout: 0.1
+  fallback_route: whisper
+
+whispervc:
+  bundle: checkpoints/whispervc_en_v1.safetensors
+  n_timesteps: 10
+  temperature: 1.0
+  stage3_gain: 15.0
+  peak_normalize_after_gain: true
