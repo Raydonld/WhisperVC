@@ -31,6 +31,7 @@ test = ["pytest"]
 whispervc-infer = "whispervc_infer.cli:main"
 
 [project.urls]
+Demo = "https://demo-whispervc.github.io/demo-whispervc/"
 Paper = "https://arxiv.org/abs/2511.01056"
 Models = "https://huggingface.co/RaydonLiu/WhisperVC"
 

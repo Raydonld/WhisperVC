@@ -1,5 +1,7 @@
 # WhisperVC 推理
 
+[![Demo](https://img.shields.io/badge/Demo-online-blue?logo=googlechrome&logoColor=white)](https://demo-whispervc.github.io/demo-whispervc/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-ffd21e?logo=huggingface)](https://huggingface.co/RaydonLiu/WhisperVC) [![arXiv](https://img.shields.io/badge/arXiv-2511.01056-b31b1b?logo=arxiv)](https://arxiv.org/abs/2511.01056)
+
 WhisperVC 中英文单音频推理代码。论文见 [arXiv](https://arxiv.org/abs/2511.01056)。
 
 ## 环境安装
